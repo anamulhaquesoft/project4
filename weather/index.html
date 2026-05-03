@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Weather</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <nav class="page-nav">
+    <span class="nav-current">Live weather</span>
+    <a id="forecastLink" class="nav-link" href="forecast.html">5-day forecast →</a>
+  </nav>
+
+  <h1>🌤️ Live Weather</h1>
+  <p>Search any district / city for current conditions</p>
+
+  <div class="search-box">
+    <input type="text" id="city" placeholder="Enter city / district">
+    <button type="button" onclick="getLiveWeather()">Search</button>
+  </div>
+
+  <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

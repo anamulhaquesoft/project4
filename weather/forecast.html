@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5-Day Forecast</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <nav class="page-nav">
+    <a class="nav-link" href="index.html">← Live weather</a>
+    <span class="nav-current">5-day forecast</span>
+  </nav>
+
+  <h1>📆 5-Day Forecast</h1>
+  <p>Same city search — extended outlook</p>
+
+  <div class="search-box">
+    <input type="text" id="city" placeholder="Enter city / district">
+    <button type="button" onclick="getForecast()">Search</button>
+  </div>
+
+  <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+(function () {
+  const params = new URLSearchParams(window.location.search);
+  const q = params.get("city");
+  if (q) {
+    document.getElementById("city").value = q;
+    getForecast();
+  }
+})();
+</script>
+</body>
+</html>
